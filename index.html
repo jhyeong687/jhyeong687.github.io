@@ -50,10 +50,10 @@
           <div>
             <h3 id="sensor-skillbook-title">Cloud Robotics · Sensor Skillbook</h3>
             <p class="entry-meta">Team lead, AI@Sogang · In progress <span>Fall 2026–present</span></p>
-            <p>I led our team’s SO-ARM101 study on whether a robot agent saves money by requesting only the sensor readings it needs. We compared full and on-demand sensing in MuJoCo on warm-container transfer, temperature-triggered strip dipping, single-drop dispensing, and thin-can transfer. Both conditions completed all four tasks. With on-demand sensing, the estimated cost per call fell 20.6%, and the extra calls raised the estimated total cost by 37.4%.</p>
+            <p>I led our team’s study of when a simulated SO-ARM101 should ask for sensor readings. Across four tasks and 16 MuJoCo scenes, the robot either received all sensors at every decision, requested readings in a separate call, or requested them with a movement. Each method succeeded in 15 of 16 scenes. Bundling readings with a movement cut model calls from 270 to 192 compared with separate requests. Sending all sensors had the lowest estimated cost per success ($0.64).</p>
             <ul class="entry-links">
               <li><a href="https://jhyeong687.github.io/so101-sensing-cost/">Project &amp; demos</a></li>
-              <li><a href="https://jhyeong687.github.io/so101-sensing-cost/research/manuscript.pdf">Paper</a></li>
+              <li><a href="https://jhyeong687.github.io/so101-sensing-cost/sensing-feedback/When-a-Robot-Needs-to-Sense.pdf" aria-label="Paper: When a Robot Needs to Sense (PDF)">Paper</a></li>
               <li><a href="https://github.com/jhyeong687/so101-sensing-cost">Code &amp; data</a></li>
             </ul>
           </div>
