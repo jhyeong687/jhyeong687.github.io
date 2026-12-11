@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Lee Jin Hyeong, a Sogang University undergraduate interested in robotics, with a current focus on visual and tactile feedback for grasping.">
+  <meta name="description" content="Lee Jin Hyeong, a Sogang University undergraduate studying active perception, grasp recovery, and robot policy evaluation.">
   <meta name="theme-color" content="#fcfbf8">
   <title>Lee Jin Hyeong</title>
   <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAEklEQVR42mNgGAWjYBSMAggAAAQQAAGvRYgsAAAAAElFTkSuQmCC" type="image/png">
@@ -13,8 +13,8 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="page" id="top">
     <nav aria-label="Sections">
-      <a href="#education">Education</a>
       <a href="#research">Projects</a>
+      <a href="#education">Education</a>
       <a href="#background">Study</a>
       <a href="#honors">Honors</a>
     </nav>
@@ -23,12 +23,85 @@
       <header class="intro">
         <h1>Lee Jin Hyeong</h1>
         <p class="affiliation">First-year undergraduate, Computer Science &amp; Engineering · Sogang University</p>
-        <p class="bio">I’m interested in all kinds of robots. Right now, I’m especially curious about how robots use vision and touch to tell whether they’ve grasped an object securely and decide what to do next.</p>
+        <p class="bio">I study how robots use vision and touch to check a grasp and decide when to try again.</p>
         <ul class="profile-links" aria-label="Profile links">
-          <li><a href="Lee_Jin_Hyeong_Academic_CV.pdf?v=10"><span class="document-icon" aria-hidden="true"></span>CV <span class="format">(PDF)</span></a></li>
+          <li><a href="Lee_Jin_Hyeong_Academic_CV.pdf?v=11"><span class="document-icon" aria-hidden="true"></span>CV <span class="format">(PDF)</span></a></li>
           <li><a href="https://github.com/jhyeong687"><img class="link-icon" src="assets/github.png" width="16" height="16" alt="">GitHub</a></li>
         </ul>
       </header>
+
+      <section id="research" aria-labelledby="research-title">
+        <h2 id="research-title">Projects</h2>
+
+        <article id="sensor-skillbook" class="entry has-image" aria-labelledby="sensor-skillbook-title">
+          <div>
+            <h3 id="sensor-skillbook-title">Cloud Robotics · Sensor Skillbook</h3>
+            <p class="entry-meta">Team lead, AI@Sogang · Co-first author <span>Fall 2026–present</span></p>
+            <p>I led a comparison of three sensing strategies for SO-ARM101 in MuJoCo. Each succeeded in 15 of 16 matched scenes. Bundling sensor requests with motion cut calls from 270 to 192 compared with separate requests. Sending all sensors had the lowest estimated cost per success ($0.64).</p>
+            <ul class="entry-links">
+              <li><a href="https://jhyeong687.github.io/so101-sensing-cost/">Project &amp; demos</a></li>
+              <li><a href="https://jhyeong687.github.io/so101-sensing-cost/sensing-feedback/When-a-Robot-Needs-to-Sense.pdf" aria-label="Manuscript: When a Robot Needs to Sense (PDF)">Manuscript (PDF)</a></li>
+              <li><a href="https://github.com/jhyeong687/so101-sensing-cost">Code &amp; data</a></li>
+            </ul>
+          </div>
+          <img class="thumbnail" src="assets/sensor-skillbook.webp" width="1152" height="608" loading="lazy" alt="Simulated SO-ARM101 holding a red can above the work surface">
+        </article>
+
+        <article class="entry has-image" aria-labelledby="regrasp-title">
+          <div>
+            <h3 id="regrasp-title">Regrasp or Skip? · Vision and touch for grasp recovery</h3>
+            <p class="entry-meta">MuJoCo study <span>Nov–Dec 2026</span></p>
+            <p>I designed a dual-PaXini gripper and built a MuJoCo testbed with synchronized wrist RGB-D and touch. Across 216 matched conditions, refreshing wrist RGB-D after jaw retraction raised successful placements from 184 to 207 with the recovery action held fixed.</p>
+            <ul class="entry-links">
+              <li><a href="https://jhyeong687.github.io/tactile-grasp-agent/">Project</a></li>
+              <li><a href="https://jhyeong687.github.io/tactile-grasp-agent/research/">Results</a></li>
+              <li><a href="https://jhyeong687.github.io/tactile-grasp-agent/research/papers/regrasp-study-2026-12.pdf">Technical report (PDF)</a></li>
+              <li><a href="https://github.com/jhyeong687/tactile-grasp-agent">Code &amp; CAD</a></li>
+            </ul>
+          </div>
+          <img class="thumbnail" src="assets/tactile-grasp.webp" width="768" height="432" loading="lazy" alt="Simulated SO-ARM101 grasp comparison with synchronized PaXini force maps">
+        </article>
+
+        <article id="cherish-k1" class="entry has-image" aria-labelledby="cherish-k1-title">
+          <div>
+            <h3 id="cherish-k1-title">Cherish · Humanoid motion imitation for ROBOTIS K1</h3>
+            <p class="entry-meta">Simulation study <span><time datetime="2026-12">Dec 2026</time></span></p>
+            <p>I retargeted 15 seconds of ILLIT’s Cherish to the 23-joint K1 and trained a PPO policy in 2,048 parallel Isaac Lab environments. After 5,000 updates, the final policy completed 31 of 32 simulated rollouts in a single-seed evaluation.</p>
+            <ul class="entry-links">
+              <li><a href="https://jhyeong687.github.io/illit-cherish-k1/">Project</a></li>
+              <li><a href="https://jhyeong687.github.io/illit-cherish-k1/#ppo-a-final">Final evaluation</a></li>
+              <li><a href="https://github.com/jhyeong687/illit-cherish-k1">Code</a></li>
+            </ul>
+          </div>
+          <img class="thumbnail" src="assets/cherish-k1.webp" width="480" height="320" loading="lazy" alt="ROBOTIS K1 executing the learned Cherish motion during an Isaac Sim evaluation">
+        </article>
+
+        <article class="entry has-image" aria-labelledby="vtla-title">
+          <div>
+            <h3 id="vtla-title">VTLA · Tactile input for cup separation</h3>
+            <p class="entry-meta">Experimental design lead, AI@Sogang <span>Spring–summer 2026</span></p>
+            <p>I designed a three-way π₀.₅ comparison on a physical SO-101. Our team recorded 60 demonstrations. In an offline evaluation on 408 frames from one episode, tactile input tokens gave the lowest action-prediction error.</p>
+            <ul class="entry-links">
+              <li><a href="https://jhyeong687.github.io/VTLA/">Project &amp; results</a></li>
+              <li><a href="https://github.com/jhyeong687/VTLA">Code</a></li>
+            </ul>
+          </div>
+          <img class="thumbnail" src="assets/vtla.webp" width="1400" height="818" loading="lazy" alt="A physical SO-101 with a Paxini tactile gripper over stacked paper cups">
+        </article>
+
+        <article class="entry has-image" aria-labelledby="mora-title">
+          <div>
+            <h3 id="mora-title">MORA · Mobile Robotic Arm</h3>
+            <p class="entry-meta">In progress <span>Fall 2026–present</span></p>
+            <p>I designed an SO-ARM101 mount for TurtleBot3 Burger and simulated braking, motion on slopes, and waypoint transport with a fixed payload.</p>
+            <ul class="entry-links">
+              <li><a href="https://github.com/jhyeong687/MORA">CAD &amp; code</a></li>
+              <li><a href="https://github.com/jhyeong687/MORA/blob/main/docs/EVIDENCE.md">Simulation notes</a></li>
+            </ul>
+          </div>
+          <img class="thumbnail cad" src="assets/mora.webp" width="884" height="740" loading="lazy" alt="CAD of the SO-ARM101 and TurtleBot3 assembly">
+        </article>
+      </section>
 
       <section id="education" aria-labelledby="education-title">
         <h2 id="education-title">Education</h2>
@@ -43,69 +116,10 @@
         </div>
       </section>
 
-      <section id="research" aria-labelledby="research-title">
-        <h2 id="research-title">Projects</h2>
-
-        <article id="sensor-skillbook" class="entry has-image" aria-labelledby="sensor-skillbook-title">
-          <div>
-            <h3 id="sensor-skillbook-title">Cloud Robotics · Sensor Skillbook</h3>
-            <p class="entry-meta">Team lead, AI@Sogang · In progress <span>Fall 2026–present</span></p>
-            <p>I led our team’s study of when a simulated SO-ARM101 should ask for sensor readings. Across four tasks and 16 MuJoCo scenes, the robot either received all sensors at every decision, requested readings in a separate call, or requested them with a movement. Each method succeeded in 15 of 16 scenes. Bundling readings with a movement cut model calls from 270 to 192 compared with separate requests. Sending all sensors had the lowest estimated cost per success ($0.64).</p>
-            <ul class="entry-links">
-              <li><a href="https://jhyeong687.github.io/so101-sensing-cost/">Project &amp; demos</a></li>
-              <li><a href="https://jhyeong687.github.io/so101-sensing-cost/sensing-feedback/When-a-Robot-Needs-to-Sense.pdf" aria-label="Paper: When a Robot Needs to Sense (PDF)">Paper</a></li>
-              <li><a href="https://github.com/jhyeong687/so101-sensing-cost">Code &amp; data</a></li>
-            </ul>
-          </div>
-          <img class="thumbnail" src="assets/sensor-skillbook.webp" width="1152" height="608" loading="lazy" alt="Simulated SO-ARM101 holding a red can above the work surface">
-        </article>
-
-        <article class="entry has-image" aria-labelledby="regrasp-title">
-          <div>
-            <h3 id="regrasp-title">Regrasp or Skip? · Vision and touch for grasp recovery</h3>
-            <p class="entry-meta">Completed <span>Nov–Dec 2026</span></p>
-            <p>I designed parallel jaws for two PaXini pads and printable camera mounts, and built a MuJoCo testbed with synchronized wrist RGB-D and touch. I replayed grasp attempts from the same simulator state to study when to look again and whether touch helps the robot decide to recenter, tighten its grip, or do both.</p>
-            <ul class="entry-links">
-              <li><a href="https://jhyeong687.github.io/tactile-grasp-agent/">Project</a></li>
-              <li><a href="https://jhyeong687.github.io/tactile-grasp-agent/research/">Results</a></li>
-              <li><a href="https://jhyeong687.github.io/tactile-grasp-agent/research/papers/regrasp-study-2026-12.pdf">Paper</a></li>
-              <li><a href="https://github.com/jhyeong687/tactile-grasp-agent">Code &amp; CAD</a></li>
-            </ul>
-          </div>
-          <img class="thumbnail" src="assets/tactile-grasp.webp" width="768" height="432" loading="lazy" alt="Simulated SO-ARM101 grasp comparison with synchronized PaXini force maps">
-        </article>
-
-        <article class="entry has-image" aria-labelledby="vtla-title">
-          <div>
-            <h3 id="vtla-title">VTLA · Tactile input for cup separation</h3>
-            <p class="entry-meta">Experimental design lead, AI@Sogang <span>Spring–summer 2026</span></p>
-            <p>I designed a π₀.₅ comparison on an SO-101 with a no-touch baseline and two ways of using tactile feedback. We collected 60 demonstrations and ran an offline pilot on 408 frames from one demonstration.</p>
-            <ul class="entry-links">
-              <li><a href="https://jhyeong687.github.io/VTLA/">Project &amp; results</a></li>
-              <li><a href="https://github.com/jhyeong687/VTLA">Code</a></li>
-            </ul>
-          </div>
-          <img class="thumbnail" src="assets/vtla.webp" width="1400" height="818" loading="lazy" alt="A physical SO-101 with a Paxini tactile gripper over stacked paper cups">
-        </article>
-
-        <article class="entry has-image" aria-labelledby="mora-title">
-          <div>
-            <h3 id="mora-title">MORA · Mobile Robotic Arm</h3>
-            <p class="entry-meta">In progress <span>Fall 2026–present</span></p>
-            <p>I designed a mount to put an SO‑ARM101 on a TurtleBot3 Burger. So far, I’ve simulated braking, motion on slopes, and waypoint transport with a fixed payload.</p>
-            <ul class="entry-links">
-              <li><a href="https://github.com/jhyeong687/MORA">CAD &amp; code</a></li>
-              <li><a href="https://github.com/jhyeong687/MORA/blob/main/docs/EVIDENCE.md">Simulation notes</a></li>
-            </ul>
-          </div>
-          <img class="thumbnail cad" src="assets/mora.webp" width="884" height="740" loading="lazy" alt="CAD of the SO-ARM101 and TurtleBot3 assembly">
-        </article>
-      </section>
-
       <section id="background" aria-labelledby="background-title">
         <h2 id="background-title">Study</h2>
         <ul class="compact-list">
-          <li><strong>Robot Perception &amp; Learning</strong><span>Organized and led a six-week reading group at AI@Sogang on robot learning, active perception, and failure recovery. Reading about active perception led me to design a LIBERO pilot to test whether a robot should recheck its observations before executing a delayed action.</span></li>
+          <li><strong>Robot Perception &amp; Learning</strong><span>Led a six-week AI@Sogang reading group on robot learning, active perception, and failure recovery. Designed a LIBERO pilot to test when a robot should recheck its observations before a delayed action.</span></li>
           <li><strong>VLA Reading Group</strong><span>Studied diffusion, flow matching, VLA world models, and tactile policies with AI@Sogang.</span></li>
           <li><strong>Independent study</strong><span>Worked through <a href="https://diffusion.csail.mit.edu/2025/index.html">MIT 6.S184</a> materials on flow matching and diffusion models.</span></li>
         </ul>
