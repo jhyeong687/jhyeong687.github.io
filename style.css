@@ -185,6 +185,7 @@ figcaption { margin-top: 0.3rem; font-size: 0.95rem; }
 .compact-list strong { display: block; font-weight: 600; }
 .compact-list span { display: block; }
 .honors-list li { display: grid; grid-template-columns: 3.15rem minmax(0, 1fr); gap: 1.25rem; }
+.honors-list li > div { grid-column: 2; }
 .honors-list time { font-variant-numeric: tabular-nums; }
 footer {
   margin-top: 2.5rem;
