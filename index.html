@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#fcfbf8">
   <title>Lee Jin Hyeong</title>
   <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAEklEQVR42mNgGAWjYBSMAggAAAQQAAGvRYgsAAAAAElFTkSuQmCC" type="image/png">
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -25,7 +25,7 @@
         <p class="affiliation">First-year undergraduate, Computer Science &amp; Engineering · Sogang University</p>
         <p class="bio">I’m interested in robots of all kinds, especially how they can use touch to regrasp objects and recover from failures. I’m currently exploring agentic robotics and weight-space programming.</p>
         <ul class="profile-links" aria-label="Profile links">
-          <li><a href="Lee_Jin_Hyeong_Academic_CV.pdf?v=23"><span class="document-icon" aria-hidden="true"></span>CV <span class="format">(PDF)</span></a></li>
+          <li><a href="Lee_Jin_Hyeong_Academic_CV.pdf?v=24"><span class="document-icon" aria-hidden="true"></span>CV <span class="format">(PDF)</span></a></li>
           <li><a href="https://github.com/jhyeong687"><img class="link-icon" src="assets/github.png" width="16" height="16" alt="">GitHub</a></li>
           <li><a href="https://www.linkedin.com/in/%EC%A7%84%ED%98%95-%EC%9D%B4-b419b3447/">LinkedIn</a></li>
         </ul>
@@ -45,12 +45,12 @@
       </section>
 
       <section id="research" aria-labelledby="research-title">
-        <h2 id="research-title">Projects</h2>
+        <h2 id="research-title">Projects <time datetime="2026">2026</time></h2>
 
         <article id="sensor-skillbook" class="entry has-image" aria-labelledby="sensor-skillbook-title">
           <div>
             <h3 id="sensor-skillbook-title">Sensor Skillbook · Selective sensing for robot manipulation</h3>
-            <p class="entry-meta">Team lead, AI@Sogang · Co-first author <span>Fall 2026–present</span></p>
+            <p class="entry-meta">Team lead and co-first author, AI@Sogang <span>In progress</span></p>
             <p>I compared how the same model received sensor data while controlling an SO-ARM101 in MuJoCo. All three interfaces succeeded in 15 of 16 matched scenes. Bundling requests for post-move readings with motion commands cut model decisions from 270 to 192 compared with separate requests. Automatically sending all sensor data had the lowest estimated cost per success ($0.64).</p>
             <ul class="entry-links">
               <li><a href="https://jhyeong687.github.io/so101-sensing-cost/">Project &amp; demos</a></li>
@@ -64,7 +64,7 @@
         <article id="regrasp" class="entry has-image" aria-labelledby="regrasp-title">
           <div>
             <h3 id="regrasp-title">Regrasp or Skip? · Vision and touch for grasp recovery</h3>
-            <p class="entry-meta">MuJoCo study <span>Nov–Dec 2026</span></p>
+            <p class="entry-meta">Gripper design and MuJoCo simulation</p>
             <p>I designed an SO-ARM101 gripper with two PaXini pads and tested four recovery actions in MuJoCo. For the same retry, delaying capture from a fixed RGB-D camera until the jaws retracted raised placement success from 85.2% to 95.8% across 216 matched conditions.</p>
             <ul class="entry-links">
               <li><a href="https://jhyeong687.github.io/tactile-grasp-agent/">Project &amp; replay</a></li>
@@ -79,7 +79,7 @@
         <article class="entry has-image" aria-labelledby="vtla-title">
           <div>
             <h3 id="vtla-title">VTLA · Tactile input for cup separation</h3>
-            <p class="entry-meta">Experimental design lead, Team 404 (AI@Sogang) <span>Spring–summer 2026</span></p>
+            <p class="entry-meta">Experimental design lead, Team 404, AI@Sogang</p>
             <p>I designed a three-way π₀.₅ comparison on a physical SO-101. Our team recorded 60 demonstrations. In an offline evaluation on 408 frames from one episode, tactile input tokens gave the lowest action-prediction error.</p>
             <ul class="entry-links">
               <li><a href="https://jhyeong687.github.io/VTLA/">Project &amp; results</a></li>
@@ -92,20 +92,34 @@
         <article id="cherish-k1" class="entry has-image" aria-labelledby="cherish-k1-title">
           <div>
             <h3 id="cherish-k1-title">Cherish · Humanoid motion imitation for ROBOTIS K1</h3>
-            <p class="entry-meta">Simulation study <span><time datetime="2026-12">Dec 2026</time></span></p>
+            <p class="entry-meta">PPO training in Isaac Lab</p>
             <p>I retargeted 15 seconds of ILLIT’s Cherish to the 23-joint K1 and trained a PPO policy for 5,000 updates in 2,048 parallel Isaac Lab environments. The final policy completed the 14.96-second motion in 31 of 32 simulated rollouts at one evaluation seed.</p>
             <ul class="entry-links">
               <li><a href="https://jhyeong687.github.io/illit-cherish-k1/">Project</a></li>
               <li><a href="https://github.com/jhyeong687/illit-cherish-k1">GitHub</a></li>
             </ul>
           </div>
-          <img class="thumbnail" src="assets/cherish-k1.webp" width="480" height="320" loading="lazy" alt="ROBOTIS K1 executing the learned Cherish motion during an Isaac Sim evaluation">
+          <img class="thumbnail" src="assets/cherish-sequence.webp" width="1440" height="1024" loading="lazy" alt="Three poses from a single completed K1 rollout of Cherish under pink and violet lighting">
+        </article>
+
+        <article id="k1-recovery" class="entry has-image" aria-labelledby="k1-recovery-title">
+          <div>
+            <h3 id="k1-recovery-title">K1 · Push detection and motion recovery</h3>
+            <p class="entry-meta">Matched trials in MuJoCo</p>
+            <p>I used the typical sensor error at each phase of a dance or squat to distinguish pushes from normal motion. Across 720 matched pushes lasting 240 ms each, my detector raised 255 early alerts (within 120 ms), up from 22. With the same recovery rule, the number of successful recoveries at 1.5 seconds barely changed, from 489 to 486.</p>
+            <ul class="entry-links">
+              <li><a href="https://jhyeong687.github.io/k1-motion-timing/">Project &amp; replays</a></li>
+              <li><a href="https://jhyeong687.github.io/k1-motion-timing/Push-Detection-and-Motion-Recovery-on-K1.pdf">Technical report (PDF)</a></li>
+              <li><a href="https://github.com/jhyeong687/k1-motion-timing">Code &amp; data</a></li>
+            </ul>
+          </div>
+          <a class="thumbnail recovery-pair" href="https://jhyeong687.github.io/k1-motion-timing/#featured-replays" aria-label="Compare two simulated K1 responses to the same push, one falling and one recovering"></a>
         </article>
 
         <article class="entry has-image" aria-labelledby="mora-title">
           <div>
             <h3 id="mora-title">MORA · Mobile Robotic Arm</h3>
-            <p class="entry-meta">In progress <span>Fall 2026–present</span></p>
+            <p class="entry-meta">TurtleBot3 Burger and SO-ARM101 <span>In progress</span></p>
             <p>I designed an SO-ARM101 mount for TurtleBot3 Burger and simulated braking, motion on slopes, and waypoint transport with a fixed payload.</p>
             <ul class="entry-links">
               <li><a href="https://github.com/jhyeong687/MORA">CAD &amp; code</a></li>

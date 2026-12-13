@@ -125,6 +125,16 @@ h2 {
   border-bottom: 1px solid var(--line);
 }
 h3 { font: 600 1.22rem/1.28 var(--serif); }
+#research-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+#research-title time {
+  font: 400 1.1rem/1.2 var(--serif);
+  letter-spacing: 0;
+  color: #485460;
+}
 .education-entry {
   display: grid;
   grid-template-columns: 3.15rem minmax(0, 1fr);
@@ -155,7 +165,7 @@ h3 { font: 600 1.22rem/1.28 var(--serif); }
   margin: 0.2rem 0 0.48rem;
   font-size: 0.98rem;
 }
-.entry-meta span { white-space: nowrap; }
+.entry-meta span { white-space: nowrap; color: #485460; font-style: italic; }
 .entry-links { gap: 0.3rem 1rem; margin-top: 0.32rem; font-size: 1rem; }
 .has-image {
   display: grid;
@@ -172,6 +182,19 @@ h3 { font: 600 1.22rem/1.28 var(--serif); }
   border-radius: 0.35rem;
   background: #ffffff;
 }
+/* Show the paired poses from the same frame, without the video overlay. */
+.recovery-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  overflow: hidden;
+  background: #102333;
+}
+.recovery-pair::before, .recovery-pair::after {
+  content: "";
+  background: url("assets/k1-recovery.jpg") 6.3% 43% / 632% auto no-repeat;
+}
+.recovery-pair::after { background-position-x: 64.55%; }
 .cad { object-fit: contain; }
 .replay { margin-top: 0.3rem; }
 .replay summary { width: fit-content; cursor: pointer; font-size: 1rem; }
